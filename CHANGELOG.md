@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - Unreleased
+
+### Added
+
+- JSON Schema validation and completion for Crossly workflow files (`*.crossly-workflow.json`, what Workflows → Export JSON downloads), from the bundled `workflow-v1.json` (published at https://crossly.net/schemas/workflow-v1.json).
+
+### Changed
+
+- The recipe library names its files `<slug>.crossly-recipe.json`; `crossly-recipes/recipes/**/*.json` still matches them.
+
 ## [0.1.0] - 2026-11-27
 
 ### Added
@@ -11,4 +21,5 @@ All notable changes to this project are documented here. The format follows [Kee
 - Hover documentation for every trigger, condition and action type and its config keys, from the schema.
 - Snippets: `crossly-recipe`, `crossly-recipe-condition`, `crossly-bundle`, `crossly-trigger`, `crossly-condition`, `crossly-action`.
 
+[0.2.0]: https://github.com/crossly-dev/crossly-vscode/releases/tag/v0.2.0
 [0.1.0]: https://github.com/crossly-dev/crossly-vscode/releases/tag/v0.1.0

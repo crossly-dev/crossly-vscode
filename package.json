@@ -1,8 +1,8 @@
 {
   "name": "crossly",
   "displayName": "Crossly",
-  "description": "Crossly automation recipes in VS Code: schema validation, \"did you mean\" diagnostics, hover docs for every trigger, condition and action, and snippets.",
-  "version": "0.1.0",
+  "description": "Crossly automation recipes and workflow files in VS Code: schema validation, \"did you mean\" diagnostics, hover docs for every trigger, condition and action, and snippets.",
+  "version": "0.2.0",
   "publisher": "crossly",
   "license": "MIT",
   "icon": "icon.png",
@@ -19,6 +19,7 @@
     "crosslisting",
     "automation",
     "recipe",
+    "workflow",
     "json schema",
     "reseller"
   ],
@@ -51,6 +52,12 @@
           "**/crossly-recipes/recipes/all.json"
         ],
         "url": "./schemas/automation-recipe-bundle-v1.json"
+      },
+      {
+        "fileMatch": [
+          "*.crossly-workflow.json"
+        ],
+        "url": "./schemas/workflow-v1.json"
       }
     ],
     "snippets": [
