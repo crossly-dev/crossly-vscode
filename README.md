@@ -53,6 +53,11 @@ CI runs all of it on every push, plus weekly to catch the live schema changing.
 - [crossly-skills](https://github.com/crossly-dev/crossly-skills): Claude Code plugin for the Crossly API
 - [crossly-ai-rules](https://github.com/crossly-dev/crossly-ai-rules): rules for AI coding agents
 
+## Links
+
+- [Create a free Crossly account](https://crossly.net/register)
+- [All Crossly developer tools](https://github.com/crossly-dev)
+
 ## License
 
 [MIT](https://github.com/crossly-dev/crossly-vscode/blob/main/LICENSE)
