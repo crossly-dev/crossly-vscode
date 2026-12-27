@@ -1,6 +1,38 @@
-# Crossly for VS Code
+<p align="center">
+  <a href="https://crossly.net"><img src="https://crossly.net/logo.png" alt="Crossly" height="64"></a>
+</p>
 
-[![ci](https://github.com/crossly-dev/crossly-vscode/actions/workflows/ci.yml/badge.svg)](https://github.com/crossly-dev/crossly-vscode/actions/workflows/ci.yml) [![release](https://github.com/crossly-dev/crossly-vscode/actions/workflows/release.yml/badge.svg)](https://github.com/crossly-dev/crossly-vscode/actions/workflows/release.yml) [![license](https://img.shields.io/badge/license-MIT-blue)](https://github.com/crossly-dev/crossly-vscode/blob/main/LICENSE)
+<h1 align="center">Crossly for VS Code</h1>
+
+<p align="center">Check Crossly automation recipes and workflow files as you type in VS Code: schema validation, did-you-mean fixes, hover docs and snippets.</p>
+
+<p align="center">
+  <a href="https://github.com/crossly-dev/crossly-vscode/actions/workflows/ci.yml"><img src="https://github.com/crossly-dev/crossly-vscode/actions/workflows/ci.yml/badge.svg" alt="ci" height="20"></a> <a href="https://github.com/crossly-dev/crossly-vscode/actions/workflows/release.yml"><img src="https://github.com/crossly-dev/crossly-vscode/actions/workflows/release.yml/badge.svg" alt="release" height="20"></a> <a href="https://github.com/crossly-dev/crossly-vscode/blob/main/LICENSE"><img src="https://img.shields.io/github/license/crossly-dev/crossly-vscode" alt="License" height="20"></a>
+</p>
+
+<p align="center">
+  <a href="https://crossly.net/docs">Docs</a> ·
+  <a href="https://crossly.net/docs/api-automation">Guide</a> ·
+  <a href="https://crossly.net/register">Free account</a> ·
+  <a href="https://github.com/crossly-dev">All Crossly repos</a>
+</p>
+
+## Quick start
+
+1. Install it: `code --install-extension crossly.crossly` (or search for **Crossly** in the Extensions view).
+2. Save this as `thank-buyers.crossly-recipe.json`:
+
+```json
+{
+  "$schema": "https://crossly.net/schemas/automation-recipe-v1.json",
+  "schemaVersion": 1,
+  "name": "Thank buyers after a sale",
+  "trigger": { "type": "listing.sold" },
+  "action": { "type": "inbox.send_thank_you" }
+}
+```
+
+3. Change `listing.sold` to `listing.sol`. The editor underlines it in the Problems panel and suggests `listing.sold`.
 
 Write [Crossly](https://crossly.net) automation recipes with the editor checking them as you type. A recipe is a JSON rule (a trigger, an optional condition, an action) that you can import into Crossly or share in [crossly-dev/crossly-recipes](https://github.com/crossly-dev/crossly-recipes). This extension knows the published schema, [`automation-recipe-v1.json`](https://crossly.net/schemas/automation-recipe-v1.json): all 29 triggers, 7 conditions and 42 actions.
 
@@ -14,16 +46,16 @@ Write [Crossly](https://crossly.net) automation recipes with the editor checking
 
 ## Install
 
-From the Visual Studio Marketplace or Open VSX, search for **Crossly** (publisher `crossly`). Or download the `.vsix` from the [latest release](https://github.com/crossly-dev/crossly-vscode/releases/latest) and run:
+From the Visual Studio Marketplace, search for **Crossly** (publisher `crossly`). Or download the `.vsix` from the [latest release](https://github.com/crossly-dev/crossly-vscode/releases/latest) and run:
 
 ```sh
-code --install-extension crossly-0.1.0.vsix
+code --install-extension crossly-0.2.0.vsix
 ```
 
 Every release `.vsix` has [build provenance](https://github.com/crossly-dev/crossly-vscode/attestations); check it before installing with:
 
 ```sh
-gh attestation verify crossly-0.1.0.vsix -R crossly-dev/crossly-vscode
+gh attestation verify crossly-0.2.0.vsix -R crossly-dev/crossly-vscode
 ```
 
 ## Settings
@@ -54,11 +86,13 @@ CI runs all of it on every push, plus weekly to catch the live schema changing.
 - [crossly-skills](https://github.com/crossly-dev/crossly-skills): Claude Code plugin for the Crossly API
 - [crossly-ai-rules](https://github.com/crossly-dev/crossly-ai-rules): rules for AI coding agents
 
-## Links
-
-- [Create a free Crossly account](https://crossly.net/register)
-- [All Crossly developer tools](https://github.com/crossly-dev)
-
 ## License
 
 [MIT](https://github.com/crossly-dev/crossly-vscode/blob/main/LICENSE)
+
+---
+
+<p align="center">
+  <b>Crossly</b>: list once, sell everywhere.<br>
+  <a href="https://crossly.net">Website</a> · <a href="https://crossly.net/docs">API docs</a> · <a href="https://github.com/crossly-dev/crossly-sdk">SDK</a> · <a href="https://github.com/crossly-dev/crossly-cli">CLI</a> · <a href="https://github.com/crossly-dev/crossly-mcp">MCP</a> · <a href="https://github.com/crossly-dev">All repos</a>
+</p>
